@@ -1,7 +1,57 @@
-div{
+.container {
+    width: 300px;
+    height: 500px;
+    border: 5px solid #000;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f0f0;
+    position: relative;
+    margin: 0 auto; /* Center the container on the page */
+     /* Optional: Add a background color to the container */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Optional: Add a subtle shadow for better visibility */
+    border-radius: 10px; /* Optional: Add rounded corners */
+}
+.container img {
     width: 100%;
-    height: 100vh;
-    background-image: url(assets/WhatsApp Image 2025-06-17 at 02.04.56_033c55b9.jpg);
-    background-size: cover;
-    background-position: center;
+    height: auto;
+    object-fit: cover;
+    margin-top: -315px; /* Adjust this value to move the image up or down */
+    background-color: #f0f0f0;
+}
+.container p {
+    position: absolute;
+    bottom: 100px;
+    left: 1px;
+    right: 1px;
+    background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent background for better readability */
+    padding: 5px;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #333;
+    text-align: center;
+}
+.container button {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 20px 40px;
+    background-color: #0e1b2a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    transition: background-color 0.3s ease;
+
+}
+.container button:hover {
+    background-color: #155db4;
+}
+.container button:active {
+    background-color: #0a1621;
 }
